@@ -8,6 +8,7 @@ libs = ["lib"]
 remappings = [
     "forge-std=lib/forge-std/src",
     "@openzeppelin-contracts=lib/openzeppelin-contracts",
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
     "@ccip=lib/ccip",
     "@chainlink/local/=lib/chainlink-local/",
 ]
